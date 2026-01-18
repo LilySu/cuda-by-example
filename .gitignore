@@ -1,0 +1,47 @@
+# JetBrains IDE (CLion, IntelliJ, etc.) — almost always fully ignored
+.idea/
+
+# CMake build directories (CLion default + common variants)
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+build/
+out/
+bin/
+lib/
+
+# CUDA / C++ build artifacts
+*.o
+*.obj
+*.cu.o
+*.exe
+*.dll
+*.lib
+*.exp
+*.ilk
+*.pdb
+*.iobj
+*.ipdb
+
+# Your specific files/folders from the staging list
+bin/
+lib/
+hello_world.exe
+dev_prompt.bat   # looks like a local Windows batch file
+license.txt      # if it's a copy of a standard license — usually not needed in repo
+
+# Common ignores for any C++/CUDA project
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Optional: if you have generated documentation or misc
+*.pdf
+*.html  # if any are auto-generated
